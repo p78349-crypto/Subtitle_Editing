@@ -1,0 +1,20 @@
+# Only explicitly listed application files are eligible for publication.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/README.ko.md
+!/requirements.txt
+!/app.py
+!/run_app.bat
+!/core/
+!/core/*.py
+!/i18n/
+!/i18n/*.py
+!/i18n/*.json
+!/tts/
+!/tts/*.py
+!/ui/
+!/ui/*.py
+!/tests/
+!/tests/test_*.py
