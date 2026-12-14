@@ -7,6 +7,7 @@
 !/requirements.txt
 !/app.py
 !/run_app.bat
+!/Start_GUI.vbs
 !/core/
 !/core/*.py
 !/i18n/
