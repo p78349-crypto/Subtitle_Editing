@@ -19,3 +19,5 @@
 !/ui/*.py
 !/tests/
 !/tests/test_*.py
+__pycache__/
+*.pyc
