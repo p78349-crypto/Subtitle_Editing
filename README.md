@@ -1,4 +1,4 @@
-# Subtitle_Editing v0.2
+# Subtitle_Editing v0.3
 
 [한국어 문서 (Korean)](./README.ko.md)
 
@@ -16,6 +16,12 @@ A lightweight Windows Python (Tkinter) GUI for AI sentence/breath alignment, TTS
 ```bash
 pip install -r requirements.txt
 python app.py
+```
+
+### Whisper Model Setup (Optional)
+On first Whisper sync, `large-v3-turbo` is downloaded automatically, or you can pre-download it locally via:
+```bash
+python -m core.download_model
 ```
 
 ## License

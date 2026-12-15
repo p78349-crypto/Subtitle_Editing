@@ -1,4 +1,4 @@
-# Subtitle_Editing v0.2
+# Subtitle_Editing v0.3
 
 AI 읽기 및 더빙을 위한 문장·어감 교정, TTS 미리듣기, 자막 타임라인 동기화(Whisper/TTS) 및 `.srt` / `.vtt` / `.wav` 내보내기를 지원하는 Python GUI 도구입니다.
 
@@ -14,6 +14,12 @@ AI 읽기 및 더빙을 위한 문장·어감 교정, TTS 미리듣기, 자막 �
 ```bash
 pip install -r requirements.txt
 python app.py
+```
+
+### Whisper 모델 다운로드 (선택)
+별도 설정 없이 첫 Whisper 싱크 시 `large-v3-turbo`가 자동 다운로드되며, 아래 명령으로 로컬 모델 폴더에 미리 내려받을 수도 있습니다:
+```bash
+python -m core.download_model
 ```
 
 ## 라이선스
