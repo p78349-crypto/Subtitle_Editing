@@ -10,9 +10,13 @@
 !/Start_GUI.vbs
 !/core/
 !/core/*.py
+!/core/subtitles/
+!/core/subtitles/*.py
 !/i18n/
 !/i18n/*.py
 !/i18n/*.json
+!/packaging_se/
+!/packaging_se/build.ps1
 !/tts/
 !/tts/*.py
 !/ui/
